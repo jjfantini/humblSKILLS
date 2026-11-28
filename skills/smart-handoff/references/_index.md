@@ -19,6 +19,7 @@ Context -> categories. See `## Wiki` below for the concept enumeration.
 
 #### capture
 
+- [session-bound-state.md](wiki/handoff/capture/session-bound-state.md) - Restate Session-Bound State: Scheduled Jobs and Scratch Paths Do Not Cross
 - [session-context.md](wiki/handoff/capture/session-context.md) - Capture Session Context Without Re-Deriving It
 
 #### document
