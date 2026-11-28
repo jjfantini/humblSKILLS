@@ -140,6 +140,9 @@ Read `references/_brain.md`. Wiki concept shape: `references/_template.md`.
 **What to capture and the `[verified]` / `[assumed]` rule:**
 `references/wiki/handoff/capture/session-context.md`
 
+**Restate session-only jobs and copy scratch artifacts to a durable path:**
+`references/wiki/handoff/capture/session-bound-state.md`
+
 **Section order, file naming, the no-duplication rule:**
 `references/wiki/handoff/document/structure.md`
 
