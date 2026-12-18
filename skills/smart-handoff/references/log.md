@@ -32,3 +32,7 @@ Entry shape:
 [LINT 2026-08-03] 6 wiki, 0 raw. Hard: 0, Soft: 6. Regenerated _index.md.
 
 [LINT 2026-08-03] 6 wiki, 0 raw. Hard: 0, Soft: 6. Regenerated _index.md.
+
+[INGEST 2026-11-28] Added capture/session-bound-state: restate session-only scheduled jobs and background processes inline, copy scratch artifacts to a durable absolute path, never copy secrets. Added capture-table row in session-context. Produced 1 new concept, updated 1.
+
+[LINT 2026-11-28] 7 wiki, 0 raw. Hard: 0, Soft: 7. Regenerated _index.md.

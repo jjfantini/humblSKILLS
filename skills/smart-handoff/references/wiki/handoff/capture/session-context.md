@@ -36,6 +36,7 @@ Then fill the human half from your own context:
 | Next Steps | your plan, in order, each naming a file |
 | Environment & Commands | commands actually run this session (not guessed) |
 | Artifacts | paths and URLs surfaced this session |
+| Scheduled jobs / running processes | CronList, background tasks started this session; see [session-bound-state.md](session-bound-state.md) |
 | Gotchas & Dead Ends | approaches tried and abandoned |
 | Open Questions | decisions you deferred to the user |
 
